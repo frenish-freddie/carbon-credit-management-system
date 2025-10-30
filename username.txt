@@ -1,0 +1,13 @@
+admin:-
+    frenish
+    pass:-hello123
+
+manager:-
+    walterwhite           :-danger
+    luffy                 :-food
+
+
+user:-
+    1)john snow           :- king
+    2)zoro                :-lostboy
+    3)sanji               :-cook 

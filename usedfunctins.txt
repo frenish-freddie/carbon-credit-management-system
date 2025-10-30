@@ -1,0 +1,10 @@
+===========main file==================
+*strip():- used to remove white space 
+
+========database=======================
+*get_connection:- used to retrive connection  from connection pool(cache of established database)
+*cursor:-acts as a control structure that enables traversal over the records or rows of a database result
+
+
+==========db_manager==================
+*
